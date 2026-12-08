@@ -12,22 +12,45 @@
 
 ## 1. Proje Neden Yapıldı?
 
-Eski aykuttosun.org, zengin içeriğini okuyucuya güzel bir tasarımla sunuyordu. Ancak her yeni yazı, şiir veya etkinlik **dosya düzenlemesi gerektiriyordu**, yani teknik destek olmadan içerik eklemek mümkün değildi. Görsellerin ve PDF'lerin bir kısmı ise **başka platformlarda** duruyordu.
+aykuttosun.org, hazır bir şablon ya da genel amaçlı bir içerik sistemi değil. **Aykut Tosun'un eserleri ve sohbetleri için baştan tasarlanmış butik bir platform.**
 
-Projenin amacı tek cümleyle şuydu:
+> Aykut Tosun'a özel içeriğin tek bir yönetim panelinden dinamik olarak yönetildiği, her içerik türüne özel bir yaklaşım ve işlevle okuyucuya özel bir deneyim yaşatan, etkinlik duyurularının ve katılımcıların kişi bazında kolayca yönetildiği, Zoom derslerinin ise başka hiçbir yazılım gerektirmeden site içinde güvenle yapılabildiği bir web sitesi.
 
-> Sitenin görsel kimliğini, okuma konforunu ve hızını **birebir koruyarak**, içeriğin tamamını **teknik bilgi gerektirmeyen, siteye özel bir yönetim paneline** taşımak.
+Platform dört temel amaç üzerine kuruldu:
 
-### Elde edilen iş değeri
+### 🗂️ İçerik tek merkezden, dinamik olarak yönetilir
 
-| Önce | Şimdi |
-|---|---|
-| İçerik eklemek için dosya düzenlemek gerekiyordu | Her şey tarayıcıdan, **Türkçe bir yönetim panelinden** yapılıyor |
-| Görsel ve PDF'lerin bir kısmı dış sitelerdeydi | Tüm medya **sitenin kendi kütüphanesinde**, otomatik optimize ediliyor |
-| Yanlış bir düzenlemenin geri dönüşü yoktu | **Sürüm geçmişi**, tek tıkla geri alma ve **çöp kutusu** var |
-| Etkinlik katılımı elle takip ediliyordu | **Üyelik, başvuru, onay ve site içi Zoom odası** tek akışta |
-| Yedekleme elle yapılıyordu | **Her gece otomatik yedek** ve aylık geri yükleme denemesi var |
-| Değişikliğin siteyi bozup bozmadığı belli olmuyordu | Her değişiklik yayından önce **~2.000 otomatik testten** geçiyor |
+Yazılar, şiirler, sözler, risaleler, sohbet serileri, günün âyeti/hadisi/sözü, etkinlikler, ses kayıtları ve PDF'ler **tek bir Türkçe yönetim panelinden** ekleniyor ve güncelleniyor. Teknik bilgi gerekmiyor. Kaydedilen içerik anında sitede yerini alıyor, ileri tarihli içerik günü geldiğinde kendiliğinden yayına giriyor.
+
+### ✨ Her içerik türüne özel, butik bir deneyim sunulur
+
+Her içerik kendi doğasına uygun şekilde ele alınıyor:
+
+- **Şiirler** mısra ve kıta düzeni bozulmadan, kendine özgü tipografisiyle sunuluyor
+- **Risaleler** içindekiler, âyet/hadis kutuları ve beyit düzeniyle birer dijital kitap gibi okunuyor
+- **Âyet ve hadisler** sağdan sola, özel Arapça yazı tipiyle gösteriliyor
+- **Sesli Dinle** ile metinler sayfadan ayrılmadan dinlenebiliyor
+- **Sözler** tek dokunuşla imzalı olarak paylaşılabiliyor
+
+Sonuç olarak okuyucu, genel amaçlı bir sitede değil, **içeriğin ruhuna göre tasarlanmış bir ortamda** okuyor ve dinliyor.
+
+### 👥 Etkinlikler ve katılımcılar kişi bazında yönetilir
+
+Etkinlik duyuruları panelden dakikalar içinde yayınlanıyor. Üyeler derslere siteden başvuruyor. Her başvuru **kişi bazında** izleniyor:
+
+- Başvurular tek tek ya da toplu olarak onaylanabiliyor
+- Düzenli katılımcılar tanınıyor, istenmeyen başvurular engellenebiliyor
+- Onay, hatırlatma ve değişiklik bildirimleri kişiye özel e-postayla gidiyor
+- Katılımcı listesi Excel/CSV olarak dışa aktarılabiliyor
+
+### 🎥 Zoom dersleri site içinde, güvenle ve ek yazılım gerektirmeden yapılır
+
+Onaylanan üye, ders saatinden 15 dakika önce açılan **Katıl** düğmesiyle derse **doğrudan web sitesinin içinden** katılıyor. Zoom uygulaması kurmasına gerek kalmıyor.
+
+- Zoom bağlantısı ve toplantı şifresi **hiçbir zaman paylaşılmıyor, sitede görünmüyor**. Yalnızca onaylı üye odaya girebiliyor
+- Katılımcı bağlantısı koparsa tekrar girebiliyor, farklı cihazdan da bağlanabiliyor
+- Yönetim panelinden kimin odada olduğu canlı olarak izlenebiliyor
+- Katılımcı verileri KVKK'ya uygun şekilde, süresi dolunca Zoom tarafında da temizleniyor
 
 ---
 
